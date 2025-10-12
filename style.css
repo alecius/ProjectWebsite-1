@@ -118,6 +118,27 @@ h2 {
     border-bottom: 1px solid var(--border-color);
 }
 
+.underline-text {
+    position: relative; 
+    display: inline-block; 
+    padding-bottom: 5px; 
+}
+
+
+.underline-text::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2px; 
+    width: 100%;
+    height: 20px; 
+    
+    background-image: url('Underline.png'); 
+    background-repeat: no-repeat;
+    background-size: contain; 
+    background-position: center bottom; 
+}
+
 .navbar {
     display: flex;
     justify-content: space-between;
